@@ -1,6 +1,6 @@
 {
-  "version": "3.7.4",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.7.4｜✨ 自訂背景同步新首頁模塊透明・工時差旅純直寫秒刪・全站深色通知視窗與懸浮球側邊欄優化",
+  "version": "3.8.0",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.8.0｜✨ 全新單位首頁與待指派通知・頁內單位切換與4分頁情報卡・首頁極速安全載入・自動敲單簽核多段差旅・超短分享碼與差旅匯出入",
   "date": "2026-11-30",
   "downloadUrl": "https://github.com/guagualyyy/hsis-releases",
   "notes": [
