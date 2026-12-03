@@ -1,9 +1,9 @@
 {
-  "version": "3.8.2",
+  "version": "3.8.3",
   "name": "HSIS 客製化擴充元件",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.8.2｜⚡ 電腦原地增量更新・設定中心全域帳號同步・自動敲單開始記憶／語音與工單 AI 辨識・防閃爍修復",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.8.3｜🔀 批量轉單助手・單位首頁權限自動偵測・同機多帳號設定完全隔離・側邊欄提示跑位修復",
   "releaseUrl": "https://github.com/guagualyyy/hsis-releases",
-  "driveFileId": "1Op-eO4VST9iNBIVmLkcyYNg-t_vY7eJ4",
+  "driveFileId": "1sx2x1aNKtqWr6cZiDKrvUen00ENAcLoe",
   "zipName": "HAP_3.8.2.zip",
   "zipSize": 696508
 }
