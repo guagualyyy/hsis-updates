@@ -3,7 +3,7 @@
     "version": "3.8.4",
     "date": "2026-12-03",
     "driveFileId": "1Y6Y37MatWp2CfiWhewln5Haa2ZXyTXwc",
-    "crxName": "HAP_3.8.4.crx",
+    "crxName": "HAP_3.8.4-For iOS.crx",
     "crxSize": 748152,
     "crxDriveFileId": "1QpATGrUlOZkL8rQFFrd7bdTCgKUgsjNf",
     "changes": [
@@ -108,6 +108,9 @@
   {
     "version": "3.7.1",
     "date": "2026-11-29",
+    "crxName": "HAP_3.7.1-For iOS.crx",
+    "crxSize": 532582,
+    "crxDriveFileId": "1SQ-H1KEZMOXCJ02me6t4zwxgFgKpQXKu",
     "changes": [
       "【新增】新版首頁「今日隨手備忘錄」支援跨裝置／跨瀏覽器雲端同步（Edge 電腦 ↔ Lemur 手機 ↔ Chrome，透過私人 GitHub Gist 與一鍵配對碼同步）",
       "【升級】新版首頁「另約紀錄」改抓最新完整歷程內容，預設精簡顯示「另約原因＋預計執行時間」，點擊以獨立浮動雙欄詳情卡檢視完整紀錄（不擠壓左側內容、不撐高卡片）",
