@@ -3,6 +3,9 @@
     "version": "3.8.4",
     "date": "2026-12-03",
     "driveFileId": "1Y6Y37MatWp2CfiWhewln5Haa2ZXyTXwc",
+    "crxName": "HAP_3.8.4.crx",
+    "crxSize": 748152,
+    "crxDriveFileId": "1QpATGrUlOZkL8rQFFrd7bdTCgKUgsjNf",
     "changes": [
       "【新增】批量處理過程助手（batchProcessNote.js）：於側邊欄與任務清單頁提供「📝 批量處理過程」入口，支援本頁清單／我的待辦／單位任務／貼上單號多選，提供「附加至尾端（預設）／插入最上方／覆蓋原內容」三種模式、自動日期前綴、一鍵套用快捷文字與多組佇列分派",
       "【優化】批量轉單與批量處理過程 5 路並行加速（batchTransfer.js、batchProcessNote.js）：改採 5 路並行寫入引擎＋並行案件反查＋遇 429/5xx 自動退避重試，寫入速度提升約 4～5 倍並顯示總耗時",
