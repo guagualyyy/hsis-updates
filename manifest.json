@@ -1,9 +1,9 @@
 {
-  "version": "3.8.3",
+  "version": "3.8.4",
   "name": "HSIS 客製化擴充元件",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.8.3｜🔀 批量轉單助手・單位首頁權限自動偵測・同機多帳號設定完全隔離・側邊欄提示跑位修復",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.8.4｜📝 批量處理過程・5 路並行寫入加速・設定中心鎖定本機防搶檔・首頁逾時防誤閃・交通時間預設不填",
   "releaseUrl": "https://github.com/guagualyyy/hsis-releases",
-  "driveFileId": "1sx2x1aNKtqWr6cZiDKrvUen00ENAcLoe",
-  "zipName": "HAP_3.8.3.zip",
-  "zipSize": 719607
+  "driveFileId": "1Y6Y37MatWp2CfiWhewln5Haa2ZXyTXwc",
+  "zipName": "HAP_3.8.4.zip",
+  "zipSize": 741726
 }
