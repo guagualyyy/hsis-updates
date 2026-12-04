@@ -3,14 +3,14 @@
     "version": "3.8.8",
     "date": "2026-12-04",
     "zipName": "HAP_3.8.8.zip",
-    "zipSize": 756201,
+    "zipSize": 757398,
     "driveFileId": "1aX82bRCI2MnvQ4kZDIRDMv8Yw6M1HCC8",
     "crxName": "HAP_3.8.8-For iOS.crx",
-    "crxSize": 762873,
+    "crxSize": 764059,
     "crxDriveFileId": "1gnYng0NLBkQjOZ3T2td2esllC-RL_3Sa",
     "changes": [
-      "【修正】附件智慧命名抓錯客戶名稱（page-api-bridge.js、attachmentCompress.js）：移除對 document.body 的兜底掃描（避免抓到隱藏外掛殘留的別單客戶名），改為嚴格比對本單單號快取並於附件頁壓縮同時背景查詢 HSIS 原生單據／案件 API 取得本單真實客戶名，查無則安全省略客戶段絕不串單",
-      "【修正】工單上方快捷欄點擊「產品／設備／保養設備」誤開自動敲設備（detailTabsFix.js）：全面排除外掛注入按鈕並優先點擊原生摘要卡片本體，點擊快捷欄僅純粹跳轉至產品／設備清單頁"
+      "【修正】附件智慧命名抓錯客戶名稱（page-api-bridge.js、attachmentCompress.js）：移除對 document.body 的兜底掃描（避免抓到隱藏外掛殘留的別單客戶名）並清除誤中 html 主題類別的選擇器，改為嚴格比對本單單號快取並於附件頁壓縮同時背景查詢 HSIS 原生單據／案件 API 取得本單真實客戶名，查無則安全省略客戶段絕不串單",
+      "【修正】工單上方快捷欄「產品／設備」純跳轉與跨子頁一次到位（detailTabsFix.js）：全面排除外掛注入按鈕（不誤開自動敲設備）、完整納管建置單「產品品項」（/product）路由並於該頁保留快捷欄，同時修復排除選擇器誤中 html 主題類別導致跨子頁需點兩次才到達目標頁的問題"
     ]
   },
   {
