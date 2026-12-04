@@ -1,9 +1,9 @@
 {
-  "version": "3.8.5",
+  "version": "3.8.6",
   "name": "HSIS 客製化擴充元件",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.8.5｜📎 工單照同步任務附件・✍️ 簽核自動同步任務時間・🧭 側邊欄防回彈・🔍 修正零件下拉選單遮擋",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.8.6｜⚡ 自動敲單全程直接存檔模式・📝 任務資訊精簡欄位・📸 壓縮提示移頂防遮擋",
   "releaseUrl": "https://github.com/guagualyyy/hsis-releases",
-  "driveFileId": "1NyGkysyzV_6hHXjSfGXUH3OqyNhzszbL",
-  "zipName": "HAP_3.8.5.zip",
-  "zipSize": 746287
+  "driveFileId": "1O3PFnPwoMi_MRcBw7_wQTKfYzSuMPFnO",
+  "zipName": "HAP_3.8.6.zip",
+  "zipSize": 747556
 }
