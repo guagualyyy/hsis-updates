@@ -1,9 +1,9 @@
 {
-  "version": "3.8.6",
+  "version": "3.8.7",
   "name": "HSIS 客製化擴充元件",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.8.6｜⚡ 自動敲單全程直接存檔模式・📝 任務資訊精簡欄位・📸 壓縮提示移頂防遮擋",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.8.7｜🧭 側邊欄升級 GPU 虛擬捲動軌道（徹底根除短側邊欄滾動回彈與跳回頂端）",
   "releaseUrl": "https://github.com/guagualyyy/hsis-releases",
-  "driveFileId": "1O3PFnPwoMi_MRcBw7_wQTKfYzSuMPFnO",
-  "zipName": "HAP_3.8.6.zip",
-  "zipSize": 747556
+  "driveFileId": "1SEJjkbv30L3Uq71BRsDiJA_28GeGZZfZ",
+  "zipName": "HAP_3.8.7.zip",
+  "zipSize": 748897
 }
