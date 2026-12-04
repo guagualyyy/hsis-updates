@@ -3,13 +3,15 @@
     "version": "3.8.7",
     "date": "2026-12-04",
     "zipName": "HAP_3.8.7.zip",
-    "zipSize": 748897,
+    "zipSize": 753889,
     "driveFileId": "1SEJjkbv30L3Uq71BRsDiJA_28GeGZZfZ",
     "crxName": "HAP_3.8.7-For iOS.crx",
-    "crxSize": 755490,
+    "crxSize": 760562,
     "crxDriveFileId": "1bjy_KzuS4CswUTlFm62YLV7qASxOkvq7",
     "changes": [
-      "【升級】側邊欄重構為 GPU 虛擬捲動軌道（core/ui.js）：將 .hsis-dock-inner 改為 overflow: hidden 搭配 .hsis-dock-track 單一狀態源 translate3d 位移，以 offsetHeight 計算真實高度不受懸浮放大影響，徹底根除側邊欄較短或接近塞滿按鈕時滾動自動回彈／跳回頂端的問題；同時支援電腦滾輪平滑緩動與手機跟手慣性滑動，並優化 applyDockToolsLayout() 避免無異動時重排 DOM"
+      "【升級】側邊欄重構為 GPU 虛擬捲動軌道（core/ui.js）：將 .hsis-dock-inner 改為 overflow: hidden 搭配 .hsis-dock-track 單一狀態源 translate3d 位移，以 offsetHeight 計算真實高度不受懸浮放大影響，徹底根除側邊欄較短或接近塞滿按鈕時滾動自動回彈／跳回頂端的問題；同時支援電腦滾輪平滑緩動與手機跟手慣性滑動，並優化 applyDockToolsLayout() 避免無異動時重排 DOM",
+      "【升級】附件上傳全面改為「先壓縮完成再交給系統上傳」（page-api-bridge.js、attachmentCompress.js）：於 MAIN world document_start 以 window 捕獲最優先攔截 input、change 與拖曳 drop 事件，先透過 createImageBitmap 壓縮（單檔保證壓在 2.5MB 以下）並重設 React 狀態後再送出，徹底解決 12MB 以上照片雖顯示壓縮成功卻仍被系統判定檔案過大的問題",
+      "【修正】手機版附件壓縮完成通知拉滿全高並向左偏移（core/ui.js、attachmentCompress.js）：自手機版底部通知規則拆出獨立頂部樣式並補齊全站所有通知防拉伸／防偏移規則"
     ]
   },
   {
