@@ -1,5 +1,22 @@
 [
   {
+    "version": "3.8.9",
+    "date": "2026-12-06",
+    "zipName": "HAP_3.8.9.zip",
+    "zipSize": 785243,
+    "driveFileId": "1WWHVunr9haEbYfNGOWc5SJTH2JnMhHEr",
+    "crxName": "HAP_3.8.9-For iOS.crx",
+    "crxSize": 792060,
+    "crxDriveFileId": "1uz0wkkHGVAMOcqajLwZA-WcyA2w70wNc",
+    "changes": [
+      "【新增】設定中心內嵌式「⚡ 原地增量更新 .js」（background.js、updateChecker.js）：免跳轉新分頁，直接在設定中心完成資料夾綁定、透過背景安全代理下載更新包與 SHA-256 差異覆寫自動重載，並補上功能說明文字與本機高於遠端時的「降版防呆警告」",
+      "【新增】首頁案件卡片內建「▶ 開始」記憶開始時間鈕（homeRedesign.js、autoOrder.js）：免點進工單即可在首頁直接按下記憶開始時間（與自動敲單共用記憶並雲端同步）；同步將橘色輪播卡改為預設固定顯示「回單申請中」，並修正另約日期與純日期逾時判斷及徽章對齊",
+      "【升級】工單上方快捷欄「無痕直跳」＋「上一單／下一單待辦快切」（detailTabsFix.js）：全面改以 React Router 相容狀態一步直跳（保留編輯權限、不閃回單子首頁），修復切換「成員」時原有頁籤上色遺失，並新增白底柔影膠囊切換器（含待辦搜尋下拉選單、手機版固定於最左側）",
+      "【新增】個人「新派工／結單需補單（退件）」即時推播通知（personalTaskNotifier.js、core/ui.js）：依登入帳號獨立基準背景偵測新派工與退件補單增加，即時發出系統通知、右上角一鍵跳轉提醒卡與提示音，可於設定中心獨立開關與測試推播",
+      "【修正】全單別統一隱藏底部原生「開始任務」按鈕（core/ui.js）：補齊建置單、支援單、定保單與專案單路徑判定；同步修復「報修單即將逾時警告」畫面擁擠時標題與「最小化」按鈕重疊問題（home-sla-reminder.js）"
+    ]
+  },
+  {
     "version": "3.8.8",
     "date": "2026-12-04",
     "zipName": "HAP_3.8.8.zip",
