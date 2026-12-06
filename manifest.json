@@ -1,7 +1,7 @@
 {
-  "version": "3.8.8",
+  "version": "3.8.9",
   "name": "HSIS 客製化擴充元件",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.8.8｜🏷️ 修正附件智慧命名客戶串單改查本單真實客戶・📌 修正快捷欄點產品／設備純跳轉不誤開自動敲設備",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.8.9｜⚡ 增量更新內嵌設定中心・▶ 首頁案件開始鈕・🔀 快捷欄無痕直跳與待辦快切・🔔 新派工與退件即時推播",
   "releaseUrl": "https://github.com/guagualyyy/hsis-releases",
   "driveFileId": "1SEJjkbv30L3Uq71BRsDiJA_28GeGZZfZ",
   "zipName": "HAP_3.8.7.zip",
