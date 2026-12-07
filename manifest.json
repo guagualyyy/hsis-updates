@@ -1,9 +1,107 @@
 {
-  "version": "3.8.9",
+  "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.8.9｜⚡ 增量更新內嵌設定中心・▶ 首頁案件開始鈕・🔀 快捷欄無痕直跳與待辦快切・🔔 新派工與退件即時推播",
-  "releaseUrl": "https://github.com/guagualyyy/hsis-releases",
-  "driveFileId": "1SEJjkbv30L3Uq71BRsDiJA_28GeGZZfZ",
-  "zipName": "HAP_3.8.7.zip",
-  "zipSize": 753889
+  "version": "3.9.0",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.9.0｜🏢 單位首頁原生切換與權限同步・🔀 單據切換器進行中與重點摘要・↩️ 案件單次返回直達",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "clipboardWrite",
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icon.png",
+        "print.css",
+        "print-bank.css",
+        "print-fet.css",
+        "modules/page-api-bridge.js",
+        "dev-reload.json",
+        "updater.html",
+        "updater.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://hsis.hpicorp.com.tw/*"
+      ],
+      "js": [
+        "modules/page-api-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://hsis.hpicorp.com.tw/*"
+      ],
+      "js": [
+        "core/registry.js",
+        "core/utils.js",
+        "modules/autoExpand.js",
+        "modules/autoFill.js",
+        "modules/quickFill.js",
+        "modules/autoRefresh.js",
+        "modules/copy-tools.js",
+        "modules/audit.js",
+        "modules/print.js",
+        "modules/taskFilter.js",
+        "modules/copyWorkHours.js",
+        "modules/quickDeleteWorkHours.js",
+        "modules/syncSignOff.js",
+        "modules/copyTravelAllowance.js",
+        "modules/quickDeleteTravelAllowance.js",
+        "modules/batchAddMembers.js",
+        "modules/batchTransfer.js",
+        "modules/batchProcessNote.js",
+        "modules/darkMode.js",
+        "modules/detailTabsFix.js",
+        "modules/pending-tools.js",
+        "modules/quickDateQuery.js",
+        "modules/slaWarning.js",
+        "modules/mileageCalc.js",
+        "modules/customTheme.js",
+        "modules/iframeModal.js",
+        "modules/rowDragModules.js",
+        "modules/deviceLens.js",
+        "modules/cleanSignature.js",
+        "modules/home-sla-reminder.js",
+        "modules/personalTaskNotifier.js",
+        "modules/homeRedesign.js",
+        "modules/deptHomeRedesign.js",
+        "modules/logoLinkFix.js",
+        "modules/taskSummary.js",
+        "modules/autoResizeTextarea.js",
+        "modules/quickDownloadPdf.js",
+        "modules/cloudPdf.js",
+		"modules/homeTodayCaseSearch.js",
+		"modules/autoOrder.js",
+		"modules/warrantyCheck.js",
+        "modules/updateChecker.js",
+        "modules/repeatRepairAlert.js",
+        "modules/recentTasks.js",
+        "modules/attachmentCompress.js",
+        "modules/routePlanner.js",
+        "modules/quickLogin.js",
+        "core/ui.js"
+      ]
+    }
+  ]
 }
