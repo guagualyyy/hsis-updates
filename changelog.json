@@ -1,5 +1,20 @@
 [
     {
+        "version":  "3.9.2",
+        "date":  "2026-12-08",
+        "zipName":  "HAP_3.9.2.zip",
+        "zipSize":  833076,
+        "driveFileId":  "1kCgL_kaIWZBMPgJbCALxJZ_NGBmyOdyz",
+        "crxName":  "HAP_3.9.2-For iOS.crx",
+        "crxSize":  840437,
+        "crxDriveFileId":  "1GJ6S0QmkIudq4epvnvSpCiM3T3Ccbohc",
+        "changes":  [
+                        "【修正】出勤工時、差旅補助與客戶簽核進出子表單掉按鈕、閃白與誤跳 PDF（page-api-bridge.js、detailTabsFix.js、copyWorkHours.js）：全面改採 HSIS 原生 React Router v7 navigator.push／replace 同步編輯狀態並雙重自檢 location.state.editable，徹底解決快捷列進入或「新增 → 取消」後「新增／簽到／簽離」消失、重複新增鈕與閃回主頁，同時修復客戶簽核完成「滿意度填寫／簽名／簽章／同步任務時間」退回時誤跳「仁大資訊客戶服務工作紀錄單」PDF 預覽的問題",
+                        "【修正】工時與差旅補助切頁點「+」偶發白畫面崩潰（quickDeleteTravelAllowance.js、quickDeleteWorkHours.js、copyTravelAllowance.js）：改於原 \u003ctd\u003e／\u003cth\u003e 節點內直接 insertBefore 注入按鈕，絕不搬移 React 原生按鈕父節點，徹底根除切換表單時觸發 React removeChild NotFoundError 白畫面",
+                        "【修正】手寫簽名儲存後欄位縮圖即時同步與簽核中殘留按鈕清理（page-api-bridge.js、syncSignOff.js）：針對剛送出成功的簽名／簽章欄位，若 HSIS 後端非同步落盤導致初次查圖回傳 0 bytes 空檔，自動於 350ms～2200ms 透過原生 QueryClient 重抓縮圖讓簽名立即顯示；並於進入「簽核中／已完成」階段時自動隱藏「同步任務時間」按鈕"
+                    ]
+    },
+    {
         "version":  "3.9.1",
         "date":  "2026-12-07",
         "zipName":  "HAP_3.9.1.zip",
