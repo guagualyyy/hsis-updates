@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.9.1",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.9.1｜🛡️ 全域 API 風控護盾與限流降載・🏢 設備頁同客戶歷史設備快查・🔧 修復工時刪除／差旅＋／備品借出／重複推播",
+  "version": "3.9.2",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.9.2｜🔧 修復出勤工時／差旅補助／客戶簽核進出表單掉鈕、白畫面與誤跳PDF・✍️ 手寫簽名縮圖自動即時同步",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
