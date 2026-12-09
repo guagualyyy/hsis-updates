@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.9.2",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.9.2｜🔧 修復出勤工時／差旅補助／客戶簽核進出表單掉鈕、白畫面與誤跳PDF・✍️ 手寫簽名縮圖自動即時同步",
+  "version": "3.9.3",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.9.3｜🫧 全站純淨液態玻璃與強度拉桿・🔎 懸停鎖定玻璃透鏡・🃏 首頁案件 3D 翻轉展開（停用懸浮展開）",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
