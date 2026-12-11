@@ -1,5 +1,18 @@
 [
   {
+    "version": "3.9.4",
+    "date": "2026-12-11",
+    "zipName": "HAP_3.9.4.zip",
+    "zipSize": 858283,
+    "driveFileId": "1Yah7xfGOqHJuGZlAlc7g4pR6tL2UOML1",
+    "crxName": "HAP_3.9.4-For iOS.crx",
+    "crxSize": 865771,
+    "crxDriveFileId": "1upxTR9Ahx_rke6wqnauAAQDP_-95dW1E",
+    "changes": [
+      "【修正】個人首頁與單位首頁「更新資料」上方 KPI 大按鈕未同步重整與卡轉圈問題（page-api-bridge.js、homeRedesign.js、deptHomeRedesign.js、home-sla-reminder.js）：於 API 橋接層新增乾淨的 noCache 直連機制（維持官方乾淨網址並略過 bridge 與 HTTP 快取），點擊「更新資料」時同步清除舊快取並即時重整個人首頁全部 8 張大按鈕（含「即將逾時」SLA 重掃）與單位首頁全部 9 張 KPI 卡片，已知單位時 0ms 秒速直打、絕不卡轉圈"
+    ]
+  },
+  {
     "version": "3.9.3",
     "date": "2026-12-10",
     "zipName": "HAP_3.9.3.zip",
