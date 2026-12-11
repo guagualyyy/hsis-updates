@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.9.3",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.9.3｜🫧 全站純淨液態玻璃與強度拉桿・🔎 懸停鎖定玻璃透鏡・🃏 首頁案件 3D 翻轉展開（停用懸浮展開）",
+  "version": "3.9.4",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.9.4｜🔄 修復個人／單位首頁「更新資料」上方 KPI 大按鈕重整與防快取直連・⚡ 秒速即時同步不卡轉圈",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
