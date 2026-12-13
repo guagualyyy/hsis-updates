@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.9.4",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.9.4｜🔄 修復個人／單位首頁「更新資料」上方 KPI 大按鈕重整與防快取直連・⚡ 秒速即時同步不卡轉圈",
+  "version": "3.9.5",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.9.5｜🎨 個人首頁 5 大即時主題版型・📦 批量案件處理一站整合（敲單／轉單／處理過程）・🗺️ 首頁直開多點路線與差旅「其他」地址自動帶入算里程",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
@@ -71,6 +71,7 @@
         "modules/batchAddMembers.js",
         "modules/batchTransfer.js",
         "modules/batchProcessNote.js",
+        "modules/batchAutoOrder.js",
         "modules/darkMode.js",
         "modules/detailTabsFix.js",
         "modules/pending-tools.js",
