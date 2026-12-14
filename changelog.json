@@ -3,10 +3,10 @@
     "version": "3.9.5",
     "date": "2026-12-13",
     "zipName": "HAP_3.9.5.zip",
-    "zipSize": 906082,
+    "zipSize": 906340,
     "driveFileId": "1_RgJHe_VuI0aFzEkz1DE_w-6OoVgeIL4",
     "crxName": "HAP_3.9.5-For iOS.crx",
-    "crxSize": 914047,
+    "crxSize": 914326,
     "crxDriveFileId": "1rVOGVzjDC2XFCBYEiGmc3Gszpe-wyI_q",
     "changes": [
       "【新增】個人首頁 5 大即時版型主題切換與設定中心選單（homeRedesign.js、core/ui.js）：於「設定中心 → 基礎設定 → 個人化設定」與首頁頂部新增 5 種實裝版型（經典／風格 A Bento 現代便當盒／風格 B 雙欄極速工作台／風格 C 狀態看板流／風格 D 外勤專注時間軸），支援即時免重整切換、雲端同步、等寬 7 鍵 KPI 藥丸列與手機版彈窗自動視窗防裁切定位",
