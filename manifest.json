@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.10.1",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.10.1｜🏢 單位首頁風格2 Excel欄位篩選與「待處理/進行中」標示、🎨 首頁風格四向同步、🔍 設定中心搜尋案件開關",
+  "version": "3.10.2",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.10.2｜📱 現場打卡一指完工、✨ 光暈方塊深淺切換、🌅 曙光極光讀取動畫、📊 批量敲單即時進度條",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
@@ -94,6 +94,7 @@
         "modules/cloudPdf.js",
 		"modules/homeTodayCaseSearch.js",
 		"modules/autoOrder.js",
+		"modules/fieldCheckIn.js",
 		"modules/warrantyCheck.js",
         "modules/updateChecker.js",
         "modules/repeatRepairAlert.js",
