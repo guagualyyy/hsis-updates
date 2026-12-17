@@ -1,5 +1,18 @@
 [
   {
+    "version": "3.10.4",
+    "date": "2026-12-17",
+    "zipName": "HAP_3.10.4.zip",
+    "zipSize": 1051517,
+    "driveFileId": "1qVGogHwrabftMuOKfIQlrh1iInBzBA-y",
+    "crxName": "HAP_3.10.4-For iOS.crx",
+    "crxSize": 1060697,
+    "crxDriveFileId": "1qS_AAVNzFRpFLYwutAiZ3Dc2S71FCPxN",
+    "changes": [
+      "【修正】自動辨識列印預覽誤出現工單懸浮條與外掛工具列（print.js、print.css、print-bank.css、print-fet.css、core/registry.js、detailTabsFix.js）：修正 Edge／Chromium 列印彈窗因 document.open() 繼承工單網址導致詳細頁籤懸浮條被注入並印入 IBM／仁大／遠傳報表的問題；補上三層防護（列印視窗 data-hsis-print-window 標記與開印前清理、全站核心中止載入列印彈窗、三份列印樣式表與 @media print 強制隱藏）"
+    ]
+  },
+  {
     "version": "3.10.3",
     "date": "2026-12-16",
     "zipName": "HAP_3.10.3.zip",
