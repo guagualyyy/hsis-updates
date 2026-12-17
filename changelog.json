@@ -1,5 +1,20 @@
 [
   {
+    "version": "3.10.5",
+    "date": "2026-12-17",
+    "zipName": "HAP_3.10.5.zip",
+    "zipSize": 1054879,
+    "driveFileId": "1-JICnjh3yExRTm3B-B9rjDSH_tiRFnoC",
+    "crxName": "HAP_3.10.5-For iOS.crx",
+    "crxSize": 1064117,
+    "crxDriveFileId": "1TjYe6QRF-fE8nkCyzDUc1VYziMBjP7_o",
+    "changes": [
+      "【修正】側邊欄碰觸螢幕極限邊緣反覆回彈（core/ui.js）：移除易抖動的純 CSS :hover 與 :hover::before 消失競態，改由 JS 統一管理展開狀態與極限邊緣偵測（支援快速甩鼠貼邊平滑展開與防回彈寬限），並同步補齊液態玻璃模式下底部懸浮欄的滑出過渡動畫",
+      "【修正】工單底部懸浮快捷欄反覆上下彈回（detailTabsFix.js）：重構自動隱藏展開控制並補齊展開後底部 16px 縫隙透明橋接與極限底邊防回彈機制，徹底根除游標停在螢幕最下方時反覆彈跳的問題，且開啟工單快速切換選單時維持展開",
+      "【修正】首頁「🕒 最近」按鈕由深色切回日間模式時短暫卡黑（recentTasks.js）：移除行內深淺色寫死與背景慢速 transition，改為純 CSS 即時連動 html.__hsisDarkMode，切換深淺色與 ViewTransition 第 0 幀即與頂欄按鈕完全同步變色"
+    ]
+  },
+  {
     "version": "3.10.4",
     "date": "2026-12-17",
     "zipName": "HAP_3.10.4.zip",
