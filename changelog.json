@@ -1,5 +1,19 @@
 [
   {
+    "version": "3.10.6",
+    "date": "2026-12-18",
+    "zipName": "HAP_3.10.6.zip",
+    "zipSize": 1056025,
+    "driveFileId": "1gGsCVXaZWG-4HL_94FJnTyn0MkhztX-H",
+    "crxName": "HAP_3.10.6-For iOS.crx",
+    "crxSize": 1065231,
+    "crxDriveFileId": "1bFgI6MPNXE_HCgtAhvPFssRUmT_ScCkv",
+    "changes": [
+      "【修正】懸浮球模式移至上方按鈕時提前收合（core/ui.js）：移除 .hsis-dock-track 的 display: contents 改為實體 Flex 容器避免 Chromium 命中判定斷層，調整滑鼠感應墊層級並相容觸控螢幕筆電外接滑鼠（手機純觸控透過 .hsis-ball-mouse-active 隔離）；補齊上方按鈕懸停保活與收合前雙重座標檢核，且從側邊欄切回懸浮球時自動重設展開狀態",
+      "【修正】單位首頁「🔥 逾時 / 補單」混入 RE 維修與料件單據（deptHomeRedesign.js）：將備品／零件／維修（RE-）徹底排除出逾時補單計數、篩選清單、右側急件摘要與風格 1 人員急件角標，並於風格 2「緊急／逾時優先」預設排序將料件／維修置於一般工單之後"
+    ]
+  },
+  {
     "version": "3.10.5",
     "date": "2026-12-17",
     "zipName": "HAP_3.10.5.zip",
