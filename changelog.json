@@ -1,5 +1,22 @@
 [
   {
+    "version": "3.10.8",
+    "date": "2026-12-21",
+    "zipName": "HAP_3.10.8.zip",
+    "zipSize": 1082256,
+    "driveFileId": "1RLB86qCrULvVyctyy4rlb9JEfeMezP_2",
+    "crxName": "HAP_3.10.8-For iOS.crx",
+    "crxSize": 1091631,
+    "crxDriveFileId": "14WR0pDEJzcam2eWgr1G8QFxAG5zSGx8O",
+    "changes": [
+      "【升級】差旅補助快速複製支援多筆複選（copyTravelAllowance.js）：「請選擇要複製的差旅來源」彈窗升級為卡片勾選多選模式，新增已選筆數、全選／取消全選與底部「複製已選（N 筆）」批次循序寫入按鈕，並於各卡右上角保留單筆直複製捷徑，完成後統一原頁靜默刷新",
+      "【修正】案件／工單子頁返回必回該案主頁、主頁返回才回首頁（detailTabsFix.js）：同時支援工單主頁（TC/TS/TB/TM/TP）、案件主頁（CC/CS/CB/CM/CP）與全部關聯子頁；改由網址／錨點／麵包屑精準回推所屬主頁並無痕直跳，無論點擊返回鈕或瀏覽器／手機返回鍵皆保證不跳過主頁或誤踢出首頁，主頁返回則依進入來源自動回到單位首頁或個人首頁",
+      "【修正】切換至單位首頁偶發白畫面免重整（deptHomeRedesign.js、homeRedesign.js）：移除單位首頁容器退回 document.body 的誤隱藏 #root 問題，於 <main> 就緒瞬間自動掛載，並修正個人／單位首頁交接殘留隱藏節點與 isRenderingDept 鎖定防卡死",
+      "【修正】由無單位首頁帳號切換至有單位首頁帳號免重整空白（page-api-bridge.js、deptHomeRedesign.js、homeRedesign.js）：進出登入頁或偵測新帳號 JWT 時立即清空舊帳號 Token 與側錄快取，單位首頁完整重置權限偵測、單位快取與舊 DOM 並自動重新渲染",
+      "【修正】單位首頁風格 2（戰情室）切換分類短暫跳回新經典首頁（deptHomeRedesign.js）：以雙層主題選擇器搭配 hidden／display:none 嚴格隔離經典區塊、非經典風格不重繪經典 DOM、風格 2 分類切換阻斷冒泡並鎖定舞台高度且自動補載缺漏分頁明細，徹底消除閃跳"
+    ]
+  },
+  {
     "version": "3.10.7",
     "date": "2026-12-21",
     "zipName": "HAP_3.10.7.zip",
