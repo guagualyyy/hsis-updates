@@ -3,17 +3,18 @@
     "version": "3.10.7",
     "date": "2026-12-21",
     "zipName": "HAP_3.10.7.zip",
-    "zipSize": 1074689,
+    "zipSize": 1075391,
     "driveFileId": "183YantlYBQh0K7JcoQUJilXpuSOmmLEY",
     "crxName": "HAP_3.10.7-For iOS.crx",
-    "crxSize": 1084037,
+    "crxSize": 1084750,
     "crxDriveFileId": "1wnIoE7q12mOKv8vkJguazzjdzrp_Nyff",
     "changes": [
       "【修正】批量敲單／一指完工／差旅複製寫入完整 HSIS 原生差旅格式（batchAutoOrder.js、fieldCheckIn.js、copyTravelAllowance.js）：送出前自動查詢原生 /api/v1/expenses/locationOptions 精準填入 departureCode／arrivedCode 與去程(outbound)／回程(return)方向，並對齊 HSIS ht() 將空字串轉 null，徹底解決外層列表與檢視頁顯示空白、以及回程誤沿用舊範本代碼變成兩個仁大部門的問題；逐單差旅 UI 同步新增去回程選單、自訂路線即時摘要與「💾 存進清單」按鈕",
       "【修正】批量敲單「🗺️ 依差旅算交通」支援多趟加總與解除手動鎖死（batchAutoOrder.js）：逐單差旅設定多筆（如去程＋回程）時自動逐趟計算並加總分鐘數；修正計算後隱藏逐單覆蓋導致手動修改預設交通時間無效的問題，多單差異時自動展開逐單設定且手動改預設值即時釋放自動覆蓋",
       "【升級】任務查詢頁改為「⚡ 指定區快選」懸浮／點擊選單＋預設空白秒開（quickFill.js、page-api-bridge.js、core/ui.js）：移除任務查詢自動帶入今日日期，桌機滑鼠停留／手機點擊彈出所指定區域與區內成員清單，點擊自動帶入上方負責單位與負責人員；同步於底層 0ms 攔截初次未帶條件的全區任務載入（對齊 Spring Boot 3 PagedModel 格式），預設空白省去漫長等待，按查詢立即載入（設定中心附開關，預設開啟）",
       "【修正】全站手機版懸浮視窗背景防穿透捲動鎖定（core/ui.js、batchAutoOrder.js）：開啟任一外掛懸浮視窗時自動鎖定背景頁面與觸控邊界防穿透，保留窗內原生 60fps 順滑捲動與簽名畫布／滑塊操作",
-      "【修正】自動辨識列印遠傳支援單自動帶入開案日期（core/utils.js、print.js）：支援單無報修日期時自動擷取「開案日期」並拆入遠傳表單的報修日期與報修時間"
+      "【修正】自動辨識列印遠傳支援單自動帶入開案日期（core/utils.js、print.js）：支援單無報修日期時自動擷取「開案日期」並拆入遠傳表單的報修日期與報修時間",
+      "【修正】支援單「LINE 派工回報」自動帶入支援說明（copy-tools.js）：補齊擷取支援說明／建置說明／保養說明／專案說明並保留多行編號換行排版，且支援專案單（TP-）與安全填入避免符號破版"
     ]
   },
   {
