@@ -1,5 +1,21 @@
 [
   {
+    "version": "3.11.3",
+    "date": "2026-12-23",
+    "zipName": "HAP_3.11.3.zip",
+    "zipSize": 1163646,
+    "driveFileId": "1Y9B10PqKfSg6RL07zjpOHov_046ef-HZ",
+    "crxName": "HAP_3.11.3-For iOS.crx",
+    "crxSize": 1173747,
+    "crxDriveFileId": "1HXO8BbwOIUVqIlvAjFuws-QG4Me59_gy",
+    "changes": [
+      "【新增】極簡外框與可拖曳收合側邊欄（shellSidebar.js、hpi-logo.png、homeRedesign.js、core/ui.js）：外圍新增隨日／夜間模式切換的圓角 HPI 圖示欄（去除原側邊欄頂部 Logo）與懸浮圓角主視窗；按住側邊欄右緣拉把向左拖曳超過 50% 即物理彈簧收合、向右拖出或單擊展開（支援橡皮筋阻力與中途打斷）；手機與小視窗預設全寬不佔空間，按左上角「≡」彈出圖示欄、再按收回並附展開背景漸進毛玻璃模糊；全面相容自訂背景主題並於首頁「風格切換」選單頂端與設定中心提供即時開關",
+      "【優化】暫存簽名直達簽核位置＋存檔後仍可跨裝置復原（cleanSignature.js、autoOrder.js）：點擊「前往客戶簽核」自動於背景完成跳轉並原地切換為「完成儲存」按鈕；點擊「完成儲存」後保留該案簽名筆跡（隱藏左下懸浮鈕，重開「請簽名」仍可跨裝置一鍵復原，清除後點「復原」亦能救回）",
+      "【修正】客戶簽核存檔後偶發未顯示簽名筆跡（page-api-bridge.js、cleanSignature.js）：擴大獨立簽核頁 QueryClient 定位深度並改採「已簽署狀態旗標＋非空簽名圖檔」雙條件看門狗核對，補齊 404／204／5xx 與 isCustomerSigned 寫入延遲重抓，並於關閉滿版簽名板後待原生畫布尺寸穩定且確認像素非空再觸發儲存",
+      "【修正】個人首頁風格 B／C／D「回單申請中」膠囊對齊與滑動裁切（homeRedesign.js）：修正外層改用 flex 垂直置中並維持軌道完整寬度，讓標題、筆數與左右箭頭精準水平對齊且不露出下一個選項"
+    ]
+  },
+  {
     "version": "3.11.2",
     "date": "2026-12-23",
     "zipName": "HAP_3.11.2.zip",
