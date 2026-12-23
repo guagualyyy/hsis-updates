@@ -1,5 +1,21 @@
 [
   {
+    "version": "3.11.4",
+    "date": "2026-12-23",
+    "zipName": "HAP_3.11.4.zip",
+    "zipSize": 1184688,
+    "driveFileId": "1OHcIKlBPOi2tjhIz9Zgew8qN1MeLkcIH",
+    "crxName": "HAP_3.11.4-For iOS.crx",
+    "crxSize": 1195191,
+    "crxDriveFileId": "1KQIuOMmzvoJJX9aZmVWSmB1PMUtv0qMv",
+    "changes": [
+      "【新增】極簡外框動態權限圖示欄、流光指引線與拖曳排序同步（shellSidebar.js）：依帳號實際權限動態對應左側圖示（含單位首頁專鈕）並補齊捲動與垂直置中；滑鼠停留觸發放大鏡預覽卡與藍色 A→B 流光展開指引線；選單頂部新增「全部收合／全部展開」切換鈕與扳手拖曳排序模式（即時同步左側圖示順序並支援跨裝置雲端同步）；修正下拉選單被主視窗遮蓋與同層子連結反灰殘留問題",
+      "【新增】側邊欄展開模式（Edge Panel）進階微調與手機獨立設定（core/ui.js）：新增「離邊緣距離（0～120px）」與「收合露邊寬度（4～28px）」即時預覽滑桿，並新增可折疊「手機版獨立調整（≤960px）」區塊讓電腦與手機各自記憶停靠與尺寸；同步修正極簡外框開關重整復位及自訂背景重整後偶發消失問題",
+      "【優化】跨裝置暫存簽名同步整合、雲端重整鈕與重新簽核連動（cleanSignature.js、page-api-bridge.js）：統一手機與電腦同步分槽與 CC／TC 單號別名避免兩端分離；懸浮暫存膠囊與滿版簽名頁新增「雲端重整同步」鈕免重整網頁即時拉取；按下「重新簽核」自動喚醒懸浮暫存簽名，按下「上一步」徹底清除原生簽名欄位與圖片快取同時完整保留暫存",
+      "【修正】單位首頁全部 6 種風格與全站中文輸入法（IME）防護（deptHomeRedesign.js、warrantyCheck.js、autoOrder.js、mileageCalc.js、audit.js）：將單位首頁經典版與風格 1～5 搜尋框獨立為常駐節點並補齊 compositionstart／compositionend 防護，徹底解決注音／拼音無法輸入中文的問題，並一併補強全站地址與關鍵字欄位的組字 Enter 防呆"
+    ]
+  },
+  {
     "version": "3.11.3",
     "date": "2026-12-23",
     "zipName": "HAP_3.11.3.zip",
