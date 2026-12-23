@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.11.0",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.11.0｜✨ 新增 TC AI 類似報修與解法助手、⚡ AI 升級 gemini-helium＋即時模型徽章、🧭 修正全單別子頁返母案與開單來源記憶、✅ 結單檢核 0 跳頁、📱 手機進行中欄寬優化",
+  "version": "3.11.1",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.11.1｜🏷️ AI 報修助手對齊 HSIS 官方設備大類選單與設備清單精準比對、🚫 排除待更新佔位字防 0 筆、🔑 修正 API Key 儲存並重試、📊 模型切換軌跡顯示",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
