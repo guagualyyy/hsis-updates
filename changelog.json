@@ -1,5 +1,21 @@
 [
   {
+    "version": "3.11.1",
+    "date": "2026-12-23",
+    "zipName": "HAP_3.11.1.zip",
+    "zipSize": 1126679,
+    "driveFileId": "1Y6FsOoA7PMIxcSaiTtJgVUM0pcWh3-6l",
+    "crxName": "HAP_3.11.1-For iOS.crx",
+    "crxSize": 1136549,
+    "crxDriveFileId": "1DMp3yjZkNlOiZPEzX1bYTT2fL0_JnKoa",
+    "changes": [
+      "【修正】AI 類似報修助手對齊 HSIS 官方「設備大類」選單與設備清單精準比對（page-api-bridge.js、aiCaseAdvisor.js）：動態載入 /api/v1/system/categories/options?type=device&level=1&enable=true（與「編輯設備 → 設備大類」選單完全一致，支援工具列即時切換）；比對歷史單改優先直查 /api/v1/calls/cases/{CC}/devices 精準核對官方 categoryName 快速過濾並將掃描上限放寬至 24 筆",
+      "【修正】排除設備欄位「待更新」佔位字＋同客戶帶症狀詞直查（aiCaseAdvisor.js）：嚴格過濾「待更新／待補／暫無／無設備／N/A」避免誤搜無關單擠爆候選池，並優先以客戶代碼搭配症狀／設備關鍵字直查歷史結案單，徹底解決 256 筆候選卻篩出 0 筆的問題",
+      "【修正】AI 類似報修助手「儲存並重試」與「貼上」API Key 誤判失敗（autoOrder.js、aiCaseAdvisor.js）：修復共用函式 window.__hsisSaveGeminiApiKey 缺少回傳值導致誤跳「請輸入有效的 API Key」，並於切換／重載金鑰時自動中斷上一筆進行中的請求立即重跑",
+      "【優化】AI 模型切換軌跡提示與 helium 高負載重試微調（aiCaseAdvisor.js）：滑鼠懸停或點擊模型徽章即可查看本次完整嘗試軌跡（如 helium HTTP 503 → 備援模型），並將 helium 遇 503 短暫重試間隔微調至約 1.1 秒"
+    ]
+  },
+  {
     "version": "3.11.0",
     "date": "2026-12-23",
     "zipName": "HAP_3.11.0.zip",
