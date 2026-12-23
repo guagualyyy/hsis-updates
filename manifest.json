@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.11.2",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.11.2｜✍️ 新增逐案簽名縮小暫存與跨裝置同步（預設關閉）、🧭 敲單助手雙模式滑動平滑切換、✨ 全站文案精簡清爽化並補齊設定中心顯示",
+  "version": "3.11.3",
+  "description": "【仁大資訊 HSIS 專屬增強】v3.11.3｜🧭 新增可拖曳收合極簡外框與日夜間 HPI 圖示欄、✍️ 簽名直達簽核＋存檔後可復原與偶發空白修復、🎨 首頁風格 B 回單膠囊對齊",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
@@ -24,6 +24,7 @@
     {
       "resources": [
         "icon.png",
+        "hpi-logo.png",
         "print.css",
         "print-bank.css",
         "print-fet.css",
@@ -79,6 +80,7 @@
         "modules/slaWarning.js",
         "modules/mileageCalc.js",
         "modules/customTheme.js",
+        "modules/shellSidebar.js",
         "modules/iframeModal.js",
         "modules/rowDragModules.js",
         "modules/deviceLens.js",
