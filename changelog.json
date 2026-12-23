@@ -1,5 +1,20 @@
 [
   {
+    "version": "3.11.5",
+    "date": "2026-12-24",
+    "zipName": "HAP_3.11.5.zip",
+    "zipSize": 1187166,
+    "driveFileId": "1K45dFM7PEERkZ_eLRKs0TvCEAoq80lEj",
+    "crxName": "HAP_3.11.5-For iOS.crx",
+    "crxSize": 1197720,
+    "crxDriveFileId": "1k2wcCOXzEZlqW4rCyLpysbQ0eCvOCMZz",
+    "changes": [
+      "【修正】手機版側邊欄無法滑動與滑動穿透背景（shellSidebar.js）：補齊側邊欄視窗高度上限與內層 Flex 捲動容器（flex: 1 1 0%、min-height: 0、overscroll-behavior: contain、touch-action: pan-y）並為各導覽項目加上 flex-shrink: 0 防壓縮；展開於模糊背景上時自動鎖定主背景並攔截模糊遮罩滑動，放行側邊欄與圖示欄 60fps 捲動及拖曳拉把收合，且手機點擊不再誤觸懸停預覽卡",
+      "【升級】全站通用懸浮層／抽屜背景防穿透鎖定引擎（core/ui.js）：支援標準屬性 data-hsis-floating-overlay、data-hsis-floating-group（同層兄弟面板共存）、data-hsis-floating-backdrop、data-hsis-scroll-container 與非鎖全頁浮動欄專用 data-hsis-scroll-contain，補齊主頁容器與單位首頁鎖定及窄視窗滑鼠滾輪防穿透，確保所有懸浮於背景之上的介面皆不滑到背景",
+      "【修正】極簡外框側邊欄與圖示欄改為純 SPA 路由切換（shellSidebar.js）：全面移除圖示欄快捷項目的整頁重載跳轉（location.assign），統一透過 React Router 靜默 SPA 路由切換，避免直接重載子路徑觸發 404"
+    ]
+  },
+  {
     "version": "3.11.4",
     "date": "2026-12-23",
     "zipName": "HAP_3.11.4.zip",
