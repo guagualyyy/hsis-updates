@@ -1,5 +1,21 @@
 [
   {
+    "version": "3.11.2",
+    "date": "2026-12-23",
+    "zipName": "HAP_3.11.2.zip",
+    "zipSize": 1138171,
+    "driveFileId": "1QEgLcCIjnCuKStYZEeohlX6xy493K0Bj",
+    "crxName": "HAP_3.11.2-For iOS.crx",
+    "crxSize": 1148182,
+    "crxDriveFileId": "1K7RQigaGljzHY2h06WNBjSd_bxsPFyuB",
+    "changes": [
+      "【新增】逐案簽名縮小暫存與跨裝置同步（預設關閉）（cleanSignature.js、core/ui.js）：於「設定中心 → 外勤敲單與填寫輔助 → 防社死純淨簽名模式」新增獨立開關（預設關閉）；開啟後於滿版簽名頁點擊「縮小暫存」即同步儲存向量筆跡至個人雲端並收合為左下懸浮縮圖鈕（嚴格僅出現在該案件與其簽核頁上，離開案件即隱藏），手機暫存後於電腦開啟同一案件可立即叫出檢視、補簽或前往客戶簽核帶入儲存",
+      "【優化】敲單助手雙模式切換流暢化（autoOrder.js、fieldCheckIn.js）：統一「逐步填寫（全 6 步驟）」與「單頁完工（免跳頁）」外框尺寸並將切換列釘選於標題下方，加入滑動色塊與左右內容平滑過渡（同幀交接零黑底閃爍，支援 prefers-reduced-motion），徹底消除切換時硬跳感",
+      "【優化】全站按鈕與設定文案精簡清爽化（全站 20 支模組與 updater.html）：全面移除過度裝飾的閃電圖示、極速與冗贅「自動」字樣（如改為「敲單助手」「逐步填寫」「單頁完工」「直接存檔」「增量更新 .js」等自然直覺用語）",
+      "【修正】設定中心白名單與分類對齊（core/ui.js）：將 cleanSignature、aiCaseAdvisor、quickFill 納入基礎設定顯示白名單並同步更新改名後卡片分類規則，且將簽名暫存鍵納入團隊公版匯出遮罩保護不外洩"
+    ]
+  },
+  {
     "version": "3.11.1",
     "date": "2026-12-23",
     "zipName": "HAP_3.11.1.zip",
