@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "HSIS 客製化擴充元件",
-  "version": "3.11.6",
-  "description": "【仁大資訊 HSIS 專屬增強】v3.11.6｜🧭 側邊欄流暢展開、無閃跳排序與全選單反藍流光、📷 設備與工單辨識提速防閃爍、✍️ 電子簽名帶入任務首圖、📱 手機背景凍結防穿透",
+  "version": "4.0.0",
+  "description": "【仁大資訊 HSIS 專屬增強】v4.0.0｜🧩 49 支模組完全解耦與 MV3 動態載入架構（可單獨安裝／卸載模組＋一鍵角色套組，未安裝不載入）",
   "icons": {
     "16": "icon.png",
     "32": "icon.png",
@@ -12,7 +12,8 @@
   "permissions": [
     "storage",
     "clipboardWrite",
-    "notifications"
+    "notifications",
+    "scripting"
   ],
   "host_permissions": [
     "<all_urls>"
@@ -36,6 +37,14 @@
       "matches": [
         "<all_urls>"
       ]
+    },
+    {
+      "resources": [
+        "modules/*.js"
+      ],
+      "matches": [
+        "*://hsis.hpicorp.com.tw/*"
+      ]
     }
   ],
   "content_scripts": [
@@ -54,57 +63,11 @@
         "*://hsis.hpicorp.com.tw/*"
       ],
       "js": [
+        "core/moduleCatalog.js",
         "core/registry.js",
         "core/utils.js",
-        "modules/autoExpand.js",
-        "modules/autoFill.js",
-        "modules/quickFill.js",
-        "modules/autoRefresh.js",
-        "modules/copy-tools.js",
-        "modules/audit.js",
-        "modules/print.js",
-        "modules/taskFilter.js",
-        "modules/copyWorkHours.js",
-        "modules/quickDeleteWorkHours.js",
-        "modules/syncSignOff.js",
-        "modules/copyTravelAllowance.js",
-        "modules/quickDeleteTravelAllowance.js",
-        "modules/batchAddMembers.js",
-        "modules/batchTransfer.js",
-        "modules/batchProcessNote.js",
-        "modules/batchAutoOrder.js",
-        "modules/darkMode.js",
-        "modules/detailTabsFix.js",
-        "modules/pending-tools.js",
-        "modules/quickDateQuery.js",
-        "modules/slaWarning.js",
-        "modules/mileageCalc.js",
-        "modules/customTheme.js",
-        "modules/shellSidebar.js",
-        "modules/iframeModal.js",
-        "modules/rowDragModules.js",
-        "modules/deviceLens.js",
-        "modules/cleanSignature.js",
-        "modules/home-sla-reminder.js",
-        "modules/personalTaskNotifier.js",
-        "modules/aiCaseAdvisor.js",
-        "modules/homeRedesign.js",
-        "modules/deptHomeRedesign.js",
-        "modules/logoLinkFix.js",
-        "modules/taskSummary.js",
-        "modules/autoResizeTextarea.js",
-        "modules/quickDownloadPdf.js",
-        "modules/cloudPdf.js",
-		"modules/homeTodayCaseSearch.js",
-		"modules/autoOrder.js",
-		"modules/fieldCheckIn.js",
-		"modules/warrantyCheck.js",
-        "modules/updateChecker.js",
-        "modules/repeatRepairAlert.js",
-        "modules/recentTasks.js",
-        "modules/attachmentCompress.js",
-        "modules/routePlanner.js",
-        "modules/quickLogin.js",
+        "core/cloudSync.js",
+        "core/aiService.js",
         "core/ui.js"
       ]
     }
