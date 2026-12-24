@@ -1,5 +1,21 @@
 [
   {
+    "version": "4.0.0",
+    "date": "2026-12-24",
+    "zipName": "HAP_4.0.0.zip",
+    "zipSize": 1225669,
+    "driveFileId": "1-uBRpfPChhU6iErcVImd9bIBoM_AEubS",
+    "crxName": "HAP_4.0.0-For iOS.crx",
+    "crxSize": 1236642,
+    "crxDriveFileId": "1C3sBZKRA3JKIkbor1Y0d2yBAXPnTDx4X",
+    "changes": [
+      "【重大架構】49 支功能模組完全拆分化解耦＋MV3 動態按需載入引擎（manifest.json、background.js、core/moduleCatalog.js、core/registry.js）：將原本靜態全部載入的 49 支模組改為純底座靜態啟動（僅 6 支核心檔），由背景服務透過 chrome.scripting.registerContentScripts 只注入使用者已安裝的 .js 檔案（未安裝模組完全不注入頁面、不佔記憶體），並內建 iOS 相容動態匯入備援機制",
+      "【重大架構】抽離三大獨立共用核心底座（core/cloudSync.js、core/aiService.js、core/utils.js）：將跨裝置雲端同步橋接、Gemini AI 金鑰與模型冷卻辨識核心、到場計時、SPA 子頁靜默刷新與 OSRM 行車里程計算統一抽離至 core/，確保單獨卸載個人首頁、敲單助手或任何功能模組時，其餘模組依然 100% 獨立正常運作",
+      "【新增】設定中心「模組管理」獨立安裝／卸載與一鍵角色套組（core/ui.js）：完整列出全部 49 支模組（含檔名、功能說明與未載入狀態），內建「全功能完整版 (49)」「外勤工程師精選 (41)」「主管／內勤精選 (30)」「輕量極簡版 (8)」四組一鍵套組與即時搜尋，點「套用並重整頁面」即生效並跨裝置同步",
+      "【優化】補齊表格列拖曳輔助標準模組註冊（rowDragModules.js）與動態晚到模組即時掛載工具列按鈕（core/ui.js），讓動態載入與原有工具列排序無縫銜接"
+    ]
+  },
+  {
     "version": "3.11.6",
     "date": "2026-12-24",
     "zipName": "HAP_3.11.6.zip",
