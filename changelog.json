@@ -1,5 +1,21 @@
 [
   {
+    "version": "3.11.6",
+    "date": "2026-12-24",
+    "zipName": "HAP_3.11.6.zip",
+    "zipSize": 1198419,
+    "driveFileId": "1lNaOKlleUT0TPbfSJQ-Ak1b0qoBzdFFS",
+    "crxName": "HAP_3.11.6-For iOS.crx",
+    "crxSize": 1209140,
+    "crxDriveFileId": "1651eMzIb5WJcm8QPwk8sxYK8XNJDtmUB",
+    "changes": [
+      "【優化】側邊欄展開零回流動畫、無閃跳排序與全選單反藍流光（shellSidebar.js）：桌面版展開／收合動畫改採純 GPU 位移避免低效能裝置掉幀、手機模糊遮罩改以純透明度淡入；新增 <nav> 專用同步微任務監聽器於首次繪製前完成排序徹底消除子選單展開閃跳（未自訂排序時清除 style.order）；點擊下拉群組時反藍焦點與左側圖示同步切換（收合／換頁恢復），且所有單層連結、下拉群組與子項目點擊皆觸發藍色流光指引線",
+      "【優化】手機版背景真實凍結防穿透捲動（core/ui.js）：升級懸浮層鎖定為 position: fixed 真實凍結背景並精準還原捲動位置，放寬斜向手勢判定與邊界緩衝讓手機捲動更跟手，彈窗開啟時自動暫隱底部打卡條防止 Android 裝置 GPU 灰白閃爍",
+      "【優化】設備銘牌與工單內容 AI 辨識全面提速＋選圖防閃爍（autoOrder.js、batchAutoOrder.js、aiCaseAdvisor.js）：改以輕量縮圖預覽搭配快取辨識圖徹底根除手機選圖畫面閃爍；條碼掃描與模型辨識並行、精簡圖片壓縮負載、調整輕快模型優先順序並新增跨模組模型冷卻記憶（限流／高負載自動短暫跳過免重複等待）",
+      "【新增】敲單助手電子簽名帶入任務首圖＋AI 類似報修按鈕穩定呈現（autoOrder.js、page-api-bridge.js、aiCaseAdvisor.js）：客戶簽核選擇電子簽名（印章）時透過橋接層自動抓取該任務附件第一張圖片並帶入上傳欄位；修正 TC 報修單右下「返回」左側 AI 按鈕因防抖饑餓與固定列可見度誤判偶發消失的問題"
+    ]
+  },
+  {
     "version": "3.11.5",
     "date": "2026-12-24",
     "zipName": "HAP_3.11.5.zip",
